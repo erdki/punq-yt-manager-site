@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PUNQ YT Manager — PUNQ GLOBAL</title>
+  <style>
+    :root { --bg:#0B0D11; --card:#131720; --border:#232A38; --text:#F3F5F8; --muted:#9BA5B4; --accent:#E53935; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font-family:"Segoe UI",system-ui,sans-serif; line-height:1.6; }
+    .wrap { max-width:860px; margin:0 auto; padding:48px 24px 64px; }
+    .badge { display:inline-block; font-size:11px; font-weight:700; letter-spacing:1.4px; color:#F87171; background:#2A1517; border:1px solid #5E2327; padding:4px 12px; border-radius:999px; }
+    h1 { font-size:34px; margin:16px 0 8px; letter-spacing:0.4px; }
+    .lead { color:var(--muted); font-size:16px; max-width:680px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin:32px 0; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:20px; }
+    .card h2 { font-size:16px; margin:0 0 8px; }
+    .card p { margin:0; color:var(--muted); font-size:14px; }
+    .links { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
+    a.btn { display:inline-block; text-decoration:none; padding:10px 18px; border-radius:7px; font-weight:600; font-size:14px; border:1px solid var(--border); background:var(--card); color:var(--text); }
+    a.btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+    footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--border); color:var(--muted); font-size:13px; display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; }
+    footer a { color:#CBD5E1; text-decoration:none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="badge">PUNQ GLOBAL · WINDOWS DESKTOP</div>
+    <h1>PUNQ YT Manager</h1>
+    <p class="lead">
+      PUNQ YT Manager is a secure Windows desktop application for creators to connect their YouTube channel via Google OAuth 2.0 (PKCE) and upload single or multiple videos using the official YouTube Data API v3 Resumable Upload protocol.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Secure OAuth 2.0 (PKCE)</h2>
+        <p>Uses Google Installed App OAuth 2.0 with PKCE S256 and local loopback redirect. Tokens are encrypted locally on your Windows device using Windows DPAPI.</p>
+      </div>
+      <div class="card">
+        <h2>Resumable Multi-Video Queue</h2>
+        <p>Upload multiple videos with per-video titles, descriptions, tags, categories, and privacy controls (Private, Unlisted, Public) with pause/resume recovery.</p>
+      </div>
+      <div class="card">
+        <h2>Zero Cloud Intermediaries</h2>
+        <p>PUNQ YT Manager communicates directly between your computer and Google's official APIs. We do not operate external servers that store your tokens or videos.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Google API Scopes Used</h2>
+      <p>
+        <code>https://www.googleapis.com/auth/youtube.readonly</code> — Read your connected YouTube channel name, ID, statistics, video categories, and recent uploads.<br />
+        <code>https://www.googleapis.com/auth/youtube.upload</code> — Upload video files you explicitly select and confirm to your YouTube channel.
+      </p>
+    </div>
+
+    <div class="links">
+      <a class="btn primary" href="privacy.html">Privacy Policy / Gizlilik Politikası</a>
+      <a class="btn" href="terms.html">Terms of Service / Kullanım Koşulları</a>
+    </div>
+
+    <footer>
+      <span>&copy; 2026 PUNQ GLOBAL — Contact: <a href="mailto:no.punq@gmail.com">no.punq@gmail.com</a></span>
+      <span><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></span>
+    </footer>
+  </div>
+</body>
+</html>
